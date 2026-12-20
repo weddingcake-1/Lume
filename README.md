@@ -1,5 +1,5 @@
 # Lume
----<img width="1024" height="1024" alt="50d57748-9bb7-4d85-b88e-e9e43f7da9c0" src="https://github.com/user-attachments/assets/6fd2b82a-aa87-40f6-a16d-f83ffd701003" />
+---<img width="200" height="200" alt="50d57748-9bb7-4d85-b88e-e9e43f7da9c0" src="https://github.com/user-attachments/assets/6fd2b82a-aa87-40f6-a16d-f83ffd701003" />
 > **A Dynamic Island for Windows 10/11 built with PyQt6** — a smooth, liquid top-edge island with media controls, live window previews, weather, notifications, an AI assistant, and speech-to-text notes.
 
 ---

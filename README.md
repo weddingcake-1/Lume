@@ -4,15 +4,13 @@
 
 ---
 
-## Quick Start
+## Download & Run
 
-### Option 1: Ready-to-use `.exe` (Recommended)
+1. Go to the **Releases** page (or the repository files if `Lume.exe` is attached directly).
+2. Download **`Lume.exe`**.
+3. Run it — no Python or dependencies required.
 
-1. Go to the **Releases** page on GitHub.
-2. Download the latest `Lume.exe`.
-3. Run it — no Python or manual package installation required.
-
-> **Note:** On first launch, Windows SmartScreen may show a warning for an unsigned executable. Click **More info → Run anyway**.
+> **SmartScreen note:** On first launch, Windows may warn about an unsigned executable. Click **More info → Run anyway**.
 
 ---
 
@@ -24,9 +22,9 @@
   * Compact pill mode (with tray/hotkey hide) and track-change peek banners
 * **Media Controls (SMTC + WASAPI Fallback)**
   * Browser, Spotify, and system player integration via Windows SMTC with cover art, seeking, and source cycling
-  * Fallback via `pycaw` for players that do not expose track metadata to Windows
+  * Fallback for players that do not expose track metadata to Windows
 * **Live Window Previews**
-  * Grid of open windows with background `PrintWindow` capture and pagination
+  * Grid of open windows with background capture and pagination
   * Hover actions: maximize, restore, minimize, `F11` fullscreen, and close
 * **Weather**
   * Current conditions and a 4-day forecast (Open-Meteo) with animated vector icons and city search (IP auto-detect + recents)
@@ -37,9 +35,9 @@
   * Voice prompts with level metering and screen analysis (`Ctrl+Alt+S`, via Gemini)
 * **Notes & Speech-to-Text**
   * Record PC audio (loopback) or microphone directly into a note with a live transcription tail
-  * Offline word-by-word mode via **Vosk** (auto-downloads ~50 MB model) with a Google / Gemini fallback
+  * Offline word-by-word mode via Vosk (auto-downloads ~50 MB model) with a cloud fallback
 * **Settings & Autostart**
-  * Built-in settings panel (appearance, color, behavior), persistence in `%APPDATA%\Lume\settings.json`, `HKCU` autostart, and customizable hotkeys[cite: 1]
+  * Built-in settings panel (appearance, color, behavior), persistence in `%APPDATA%\Lume\settings.json`, Windows autostart, and customizable hotkeys[cite: 1]
 
 ---
 
@@ -62,3 +60,19 @@ All shortcuts can be customized in Settings (the gear icon inside the expanded i
 > **Hiding:** Click `−` next to the island or inside the open panel. Bring it back with `Ctrl+Alt+Space` or the **Lume** tray icon[cite: 1].
 
 ---
+
+## Data Storage
+
+Config and history files are stored under `%APPDATA%\Lume\`:
+
+* `settings.json` — appearance, behavior, hotkeys, and recent cities
+* `ai_history.json` — chat history and DPAPI-encrypted keys
+* `notes.json` — notes and selected audio source
+* `models/` — downloaded speech models[cite: 1]
+
+---
+
+## AI & Privacy Notes
+
+* **Gemini** (Google AI Studio) and **Groq** keys are entered manually and encrypted with Windows DPAPI tied to your Windows account[cite: 1].
+* Local speech recognition runs on-device after model download; cloud recognition or screen captures are sent only to the selected provider[cite: 1].

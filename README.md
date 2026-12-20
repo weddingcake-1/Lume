@@ -29,12 +29,6 @@
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <em>Welcome Banner</em><br /><br />
-  <img width="85%" alt="Lume Welcome State" src="https://github.com/user-attachments/assets/7c272afe-2c72-4fbb-a842-e9548c088c6c" />
-</p>
-
 ---
 
 ## Download & Run

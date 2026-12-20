@@ -1,5 +1,7 @@
 <div align="center">
-  <img width="160" height="160" alt="Lume Logo" src="https://github.com/user-attachments/assets/6fd2b82a-aa87-40f6-a16d-f83ffd701003" />
+  <img width="100%" alt="Lume Greeting Banner" src="https://github.com/user-attachments/assets/3cd70dd8-4519-4427-a02f-5eaff42ff261" />
+  <br /><br />
+  <img width="140" height="140" alt="Lume Logo" src="https://github.com/user-attachments/assets/6fd2b82a-aa87-40f6-a16d-f83ffd701003" />
   <h1>Lume</h1>
   <p><strong>A Dynamic Island for Windows 10/11 built with PyQt6</strong></p>
   <p>A smooth, liquid top-edge island with media controls, live window previews, weather, notifications, an AI assistant, and speech-to-text notes.</p>
@@ -10,6 +12,28 @@
     <img src="https://img.shields.io/badge/STT-Vosk%20Offline-FF6B6B?style=flat-square" alt="Vosk" />
   </p>
 </div>
+
+---
+
+## Screenshots
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <strong>Home Dashboard</strong><br /><br />
+      <img width="100%" alt="Lume Home Dashboard" src="https://github.com/user-attachments/assets/6bc2515f-6dbb-43eb-9a2a-49051ebed26a" />
+    </td>
+    <td width="50%" align="center">
+      <strong>AI Assistant</strong><br /><br />
+      <img width="100%" alt="Lume AI Assistant" src="https://github.com/user-attachments/assets/bdd01f12-a3ee-4033-a056-4b747641ad96" />
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <em>Welcome Banner</em><br /><br />
+  <img width="85%" alt="Lume Welcome State" src="https://github.com/user-attachments/assets/7c272afe-2c72-4fbb-a842-e9548c088c6c" />
+</p>
 
 ---
 
